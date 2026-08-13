@@ -1,0 +1,24 @@
+{{ define "main" }}
+<div class="hero">
+  <h1>INTERNSHIP REPORT</h1>
+  <div class="hero-arrow">›</div>
+</div>
+
+<section class="student">
+  <h2>Student Information:</h2>
+  <p><b>Full Name:</b> Phạm Quang Thiện</p>
+  <p><b>Phone Number:</b> 0339631775</p>
+  <p><b>University:</b> <a href="https://huce.edu.vn/" target="_blank" rel="noopener">TRƯỜNG ĐẠI HỌC XÂY DỰNG HÀ NỘI</a></p>
+  <p><b>English Name:</b> Hanoi University of Civil Engineering</p>
+  <p><b>Project:</b> Kiến trúc mạng 3-Tier HA trên AWS VPC</p>
+  <p><b>Region:</b> Asia Pacific (Sydney) — ap-southeast-2</p>
+  <p><b>Implementation Date:</b> 11/08/2026</p>
+</section>
+
+<section class="intro">
+  <h2>Project Overview</h2>
+  <p>Báo cáo trình bày quá trình xây dựng và kiểm thử kiến trúc mạng 3 tầng (Web – App – Database) trên AWS VPC.</p>
+  <p>Kiến trúc sử dụng VPC 10.0.0.0/16, 2 Availability Zone, Public/Private Subnet, NAT Gateway, Application Load Balancer, Auto Scaling Group, EC2 và Amazon RDS MySQL.</p>
+  <a class="button" href="{{ "/workshop/01-muc-tieu/" | relURL }}">Start Workshop →</a>
+</section>
+{{ end }}

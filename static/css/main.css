@@ -1,0 +1,21 @@
+
+:root{--sidebar:#18212c;--sidebar-top:#2b4668;--line:#33485f;--blue:#7189a8;--text:#202a35;--muted:#778392;--orange:#f39a17}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:#fff}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:330px;background:var(--sidebar);color:#fff;overflow-y:auto;z-index:20}
+.logo{height:140px;background:var(--sidebar-top);display:flex;align-items:center;padding-left:118px;border-bottom:4px solid #4b6788}
+.aws{font-size:56px;font-weight:700;letter-spacing:-5px;line-height:1;position:relative}.aws:after{content:"";position:absolute;left:7px;right:-4px;bottom:-8px;height:4px;background:#fff;border-radius:50%;transform:rotate(-5deg)}
+.search{height:42px;margin:10px 20px 15px;border:1px solid #537090;border-radius:4px;display:flex;align-items:center;color:#a8bad0;padding:0 10px}.search span{font-size:25px}.search input{width:100%;background:transparent;border:0;outline:0;color:#fff;font-size:16px;padding:4px 7px}.search input::placeholder{color:#9eb0c5}
+.nav a{display:block;color:#e5e9ee;text-decoration:none;padding:11px 21px;font-size:17px}.nav a:hover{background:#22303e}.nav-group>a{font-weight:500}
+.subnav{display:block}.subnav a{font-size:14px;padding:7px 20px 7px 40px;color:#b8c4d1}.subnav a:hover{color:#fff}
+.more{font-size:30px;color:#8090a3;padding:22px 21px 10px;font-weight:300}.extra a{display:block;color:#d6dce4;text-decoration:none;padding:7px 21px;font-size:14px}.extra a:hover{color:#fff}.language{color:#8d9caf;padding:25px 21px;font-size:13px}
+.main{margin-left:330px;min-height:100vh}.content{max-width:1080px;margin:auto;padding:55px 72px 80px}.hero{position:relative;text-align:center;margin-bottom:70px}.hero h1{font-size:58px;font-weight:400;color:var(--blue);letter-spacing:1px;margin:5px 0}.hero-arrow{position:fixed;right:25px;top:50%;color:var(--orange);font-size:65px;font-weight:200}
+.student h2,.intro h2{font-size:34px;color:var(--blue);font-weight:400;margin:0 0 22px}.student{font-size:17px;line-height:1.65}.student p{margin:12px 0}.student a{color:#3774c6}.intro{margin-top:55px;border-top:1px solid #eef1f4;padding-top:30px}.intro p{font-size:17px;line-height:1.8}.button{display:inline-block;background:#2b4668;color:#fff;text-decoration:none;padding:12px 20px;border-radius:4px;margin-top:10px}
+.page h1{font-size:43px;color:var(--blue);font-weight:400;margin:12px 0 28px}.breadcrumbs{font-size:14px;color:#8893a0;margin-bottom:12px}.breadcrumbs a{color:#3774c6;text-decoration:none}.breadcrumbs span{padding:0 7px}
+.page-content{font-size:17px;line-height:1.8}.page-content h2{font-size:31px;color:var(--blue);font-weight:400;margin-top:40px}.page-content h3{font-size:23px;color:#587293;font-weight:500;margin-top:32px}.page-content p{margin:12px 0}.page-content li{margin:7px 0}.page-content a{color:#3774c6}.page-content blockquote{border-left:4px solid #9aaabd;margin:22px 0;padding:10px 18px;background:#f7f9fb;color:#526171}.page-content code{background:#f0f3f6;border-radius:3px;padding:2px 5px}.report-figure{margin:30px 0;text-align:center}.report-figure img{max-width:100%;max-height:700px;object-fit:contain;border:1px solid #e3e7eb;box-shadow:0 2px 12px rgba(0,0,0,.07)}.report-figure figcaption{font-size:14px;color:#707b88;font-style:italic;margin-top:9px}
+.cards{display:grid;gap:14px}.card{display:block;text-decoration:none;border:1px solid #e3e7eb;padding:18px 20px;border-radius:5px;color:var(--text)}.card:hover{border-color:#9fb0c3;background:#fafcfd}.card h2{margin:0;color:var(--blue);font-weight:500;font-size:22px}.card p{color:#687584}
+.pager{display:flex;justify-content:space-between;margin-top:55px;padding-top:20px;border-top:1px solid #e5e8ec}.pager a{color:#4774a4;text-decoration:none}.pager .next{text-align:right}
+footer{margin-left:330px;text-align:center;color:#8993a0;font-size:12px;padding:25px;border-top:1px solid #eee}
+@media(max-width:900px){.sidebar{width:245px}.main{margin-left:245px}footer{margin-left:245px}.content{padding:40px 30px}.hero h1{font-size:43px}}
+@media(max-width:650px){.sidebar{position:relative;width:100%;height:auto}.logo{height:95px;padding-left:25px}.main{margin-left:0}footer{margin-left:0}.content{padding:30px 20px}.hero h1{font-size:36px}.hero-arrow{display:none}.subnav{display:none}}

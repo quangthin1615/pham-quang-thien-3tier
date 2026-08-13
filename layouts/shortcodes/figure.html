@@ -1,0 +1,4 @@
+<figure class="report-figure">
+  <img src="{{ .Get "src" }}" alt="{{ .Get "title" }}" loading="lazy">
+  {{ with .Get "title" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

@@ -1,0 +1,21 @@
+baseURL = "/"
+languageCode = "vi"
+title = "Internship Report – Phạm Quang Thiện"
+enableRobotsTXT = true
+enableGitInfo = true
+
+[params]
+  author = "Phạm Quang Thiện"
+  university = "Hanoi University of Civil Engineering"
+  phone = "0339631775"
+  project = "Kiến trúc mạng 3-Tier HA trên AWS VPC"
+  description = "Internship Report – 3-Tier HA Architecture on AWS VPC"
+
+[caches]
+  [caches.images]
+    dir = ":cacheDir/images"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

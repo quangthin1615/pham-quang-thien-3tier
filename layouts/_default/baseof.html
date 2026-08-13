@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .Title }}{{ .Title }} – {{ end }}{{ site.Title }}</title>
+  <meta name="description" content="{{ site.Params.description }}">
+  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="aws">aws</div>
+    </div>
+    <div class="search">
+      <span>⌕</span><input id="search" type="search" placeholder="Search..." aria-label="Search">
+    </div>
+    <nav class="nav" id="nav">
+      <a href="{{ "/" | relURL }}">INTERNSHIP REPORT</a>
+
+      <div class="nav-group">
+        <a href="{{ "/worklog/" | relURL }}">1. Worklog</a>
+      </div>
+
+      <div class="nav-group">
+        <a href="{{ "/proposal/" | relURL }}">2. Proposal</a>
+      </div>
+
+      <div class="nav-group">
+        <a href="{{ "/blogs/" | relURL }}">3. Blogs Posted</a>
+      </div>
+
+      <div class="nav-group">
+        <a href="{{ "/events/" | relURL }}">4. Events Participated</a>
+      </div>
+
+      <div class="nav-group">
+        <a href="{{ "/workshop/" | relURL }}">5. Workshop</a>
+        <div class="subnav">
+          {{ range where site.RegularPages "Section" "workshop" }}
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          {{ end }}
+        </div>
+      </div>
+
+      <div class="nav-group">
+        <a href="{{ "/self-assessment/" | relURL }}">6. Self-Assessment</a>
+      </div>
+
+      <div class="nav-group">
+        <a href="{{ "/feedback/" | relURL }}">7. Sharing and Feedback</a>
+      </div>
+    </nav>
+
+    <div class="more">MORE</div>
+    <div class="extra">
+      <a href="https://aws.amazon.com/" target="_blank" rel="noopener">AWS Documentation</a>
+      <a href="https://github.com/AWS-First-Cloud-Journey/Workshop-template" target="_blank" rel="noopener">Workshop-template</a>
+      <a href="https://huce.edu.vn/" target="_blank" rel="noopener">HUCE</a>
+    </div>
+
+    <div class="language">English / Vietnamese</div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+      {{ block "main" . }}{{ end }}
+    </div>
+    <footer>Internship Report · Phạm Quang Thiện · Hanoi University of Civil Engineering</footer>
+  </main>
+
+  <script src="{{ "js/main.js" | relURL }}"></script>
+</body>
+</html>

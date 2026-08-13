@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="page">
+  <div class="breadcrumbs"><a href="{{ "/" | relURL }}">Home</a> <span>›</span> {{ .Title }}</div>
+  <h1>{{ .Title }}</h1>
+  <div class="page-content">{{ .Content }}</div>
+  <div class="pager">
+    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">‹ Previous<br><b>{{ .Title }}</b></a>{{ end }}
+    {{ with .NextInSection }}<a class="next" href="{{ .RelPermalink }}">Next ›<br><b>{{ .Title }}</b></a>{{ end }}
+  </div>
+</article>
+{{ end }}

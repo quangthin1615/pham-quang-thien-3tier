@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article class="page">
+  <div class="breadcrumbs"><a href="{{ "/" | relURL }}">Home</a> <span>›</span> {{ .Title }}</div>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <div class="cards">
+    {{ range .Pages.ByWeight }}
+      <a class="card" href="{{ .RelPermalink }}">
+        <h2>{{ .Title }}</h2>
+        <p>{{ .Summary | plainify | truncate 180 }}</p>
+      </a>
+    {{ end }}
+  </div>
+</article>
+{{ end }}
